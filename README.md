@@ -1,4 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=200&section=header&text=Bayu%20Nurcahyo&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Web%20%26%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=160&section=header" width="100%" />
+
+<h1 align="center">Bayu Nurcahyo</h1>
+<p align="center"><b>Fullstack Web & Mobile Developer</b> · Founder of <a href="https://www.instagram.com/ence.dev/">ence.dev</a></p>
 
 <div align="center">
 
@@ -18,7 +21,7 @@
 
 ## 👋 About Me
 
-Saya **Bayu Nurcahyo**, developer yang fokus membangun **sistem nyata untuk bisnis** — bukan sekadar project latihan.
+Saya **Bayu Nurcahyo**, developer yang fokus membangun **sistem nyata untuk bisnis**, bukan sekadar project latihan.
 Lewat **[ence.dev](https://www.instagram.com/ence.dev/)**, saya membantu perusahaan, instansi, dan UMKM mendigitalkan operasional mereka.
 
 ```yaml
@@ -136,10 +139,12 @@ Website & sistem informasi perusahaan.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bayuence&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayuence&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bayuence&theme=tokyonight" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bayuence&theme=tokyonight" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bayuence&bg_color=00000000&color=94A3B8&line=38BDF8&point=ffffff&area=true&area_color=38BDF8&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=bayuence&theme=tokyonight&hide_border=true&background=0D1117" />
+
+<img width="100%" src="https://ghchart.rshah.org/38BDF8/bayuence" />
 
 </div>
 
